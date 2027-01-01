@@ -13,8 +13,12 @@ It must display:
 5. Your program's version.
 
 
+
+
+
+
 =================================
-        LSIU v1.0
+        JOVOL SYSINFO v1.0
 =================================
 
 Operating System : Linux
