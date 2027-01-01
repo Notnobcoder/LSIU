@@ -1,6 +1,6 @@
 
 
-Our infrastructure team needs a lightweight command-line utility that reports basic system information.
+lightweight command-line utility that reports basic system information.
 
 
 Technical requirements
@@ -13,11 +13,8 @@ It must display:
 5. Your program's version.
 
 
-Output 
-
-Expected output (illustrative)
 =================================
-        JOVOL SYSINFO v1.0
+        LSIU v1.0
 =================================
 
 Operating System : Linux
