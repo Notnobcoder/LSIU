@@ -1,5 +1,4 @@
-
 run:
-	gcc main.c -o syslog
-	./syslog
+	gcc -std=c11 -o lsiu ./src/main.c
+	./lsiu
 		
